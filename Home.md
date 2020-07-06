@@ -1,0 +1,6 @@
+Welcome to the snake-game wiki!
+
+This games was recreated by watching this tutorial:
+https://www.youtube.com/watch?v=E_-lMZDi7Uw
+
+Comments explaining what different parts of the code do were added by me.
